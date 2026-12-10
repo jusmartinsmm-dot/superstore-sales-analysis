@@ -3,7 +3,7 @@
 Python analysis of a US retail store's sales data, exploring product performance, regional margins, the impact of discounts, customer segments and loss-making items.
 
 **Tools:** Python, Pandas, NumPy  
-**Dataset:** [Superstore Dataset (Kaggle)](COLE_O_LINK_AQUI) – 9,994 rows, 21 columns  
+**Dataset:** [Superstore Dataset (Kaggle)](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) – 9,994 rows, 21 columns  
 **Notebook:** [superstore_sales_analysis.ipynb](superstore_sales_analysis.ipynb)
 
 ---
