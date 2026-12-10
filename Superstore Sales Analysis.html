@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><style id="qw-theme">:root {
+  --contextual-navbar-foreground-color: #000000 !important;
+  --connection-foreground-color: #FFFFFF !important;
+  --automation-foreground-color: #FFFFFF !important;
+  --global-navbar-background-color: #F3F3F7 !important;
+  --accent-foreground-color: #FFFFFF !important;
+  --primary-foreground-color: #000000 !important;
+  --measure-foreground-color: #CB7600 !important;
+  --dimension-foreground-color: #1B84BF !important;
+  --warning-background-color: #FF9800 !important;
+  --warning-foreground-color: #000000 !important;
+  --success-background-color: #27700E !important;
+  --info-foreground-color: #FFFFFF !important;
+  --secondary-foreground-color: #000000 !important;
+  --info-background-color: #2196F3 !important;
+  --measure-background-color: #FFF8EF !important;
+  --contextual-navbar-background-color: #FFFFFF !important;
+  --accent-background-color: #4200DB !important;
+  --visualization-background-color: #6842FF !important;
+  --connection-background-color: #FF4B14 !important;
+  --secondary-background-color: #F9F9FB !important;
+  --danger-background-color: #C82745 !important;
+  --automation-background-color: #D600BA !important;
+  --success-foreground-color: #FFFFFF !important;
+  --danger-foreground-color: #FFFFFF !important;
+  --dimension-background-color: #EEF8FF !important;
+  --insight-foreground-color: #FFFFFF !important;
+  --primary-background-color: #FFFFFF !important;
+  --insight-background-color: #78008A !important;
+  --visualization-foreground-color: #FFFFFF !important;
+  --global-navbar-foreground-color: #5A5A5B !important;
+  --chat-column-base: 720px !important;
+  --chat-column-max: clamp(888px, 50vw, 1200px) !important;
+  --color-bg: #faf9fc !important;
+  --color-navbar-bg: #f9f9fb !important;
+  --color-navbar-fg: #131920 !important;
+  --color-navbar-divider: rgba(0, 0, 0, .12) !important;
+  --color-leftnav-bg: #ffffff !important;
+  --color-bg-chat-view: #f9f9fb !important;
+  --color-bg-secondary: #ffffff !important;
+  --color-bg-tertiary: #f9fafb !important;
+  --color-bg-hover: #f3f4f6 !important;
+  --color-surface: #f9fafb !important;
+  --color-surface-hover: #f3f4f6 !important;
+  --color-surface-active: #e5e7eb !important;
+  --color-border: rgba(0, 0, 0, .12) !important;
+  --color-border-light: rgba(0, 0, 0, .06) !important;
+  --color-border-strong: #d1d5db !important;
+  --background-toggle-off-default: rgba(255, 255, 255, 0) !important;
+  --color-primary: #4200db !important;
+  --color-primary-dark: #35009e !important;
+  --color-primary-light: #8575ff !important;
+  --color-primary-bg: #e8e6ff !important;
+  --color-primary-hover-border: #35009e !important;
+  --color-nav-icon-active: #4200db !important;
+  --color-nav-hover-border: #4200db !important;
+  --color-primary-alpha-3: color-mix(in srgb, #4200db 3%, transparent) !important;
+  --color-primary-alpha-5: color-mix(in srgb, #4200db 5%, transparent) !important;
+  --color-primary-alpha-8: color-mix(in srgb, #4200db 8%, transparent) !important;
+  --color-primary-alpha-12: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-primary-alpha-15: color-mix(in srgb, #4200db 15%, transparent) !important;
+  --color-primary-alpha-20: color-mix(in srgb, #4200db 20%, transparent) !important;
+  --color-primary-alpha-25: color-mix(in srgb, #4200db 25%, transparent) !important;
+  --color-primary-alpha-30: color-mix(in srgb, #4200db 30%, transparent) !important;
+  --color-primary-alpha-40: color-mix(in srgb, #4200db 40%, transparent) !important;
+  --color-primary-alpha-50: color-mix(in srgb, #4200db 50%, transparent) !important;
+  --color-primary-alpha-60: color-mix(in srgb, #4200db 60%, transparent) !important;
+  --color-primary-subtle: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-primary-border: color-mix(in srgb, #4200db 30%, transparent) !important;
+  --color-focus-ring: #4200db !important;
+  --color-sidebar-hover: color-mix(in srgb, #4200db 12%, transparent) !important;
+  --color-sidebar-hover-solid: color-mix(in srgb, #4200db 12%, #faf9fc) !important;
+  --block-selection-outline-offset: 2px !important;
+  --color-accent: #4200db !important;
+  --color-accent-foreground: #4200db !important;
+  --color-accent-dark: #35009e !important;
+  --color-accent-light: #e8e6ff !important;
+  --color-accent-inverse: #ffffff !important;
+  --color-link: #4200db !important;
+  --color-brand-ai-gradient-start: #6842ff !important;
+  --color-brand-ai-gradient-mid: #d600ba !important;
+  --color-brand-ai-gradient-end: #ff4b14 !important;
+  --color-brand-kiro: #9147ff !important;
+  --color-primary-gradient-end: #e8e6ff !important;
+  --color-primary-bg-solid: #e8e6ff !important;
+  --color-user-bubble: #F3F3F7 !important;
+  --color-user-bubble-text: #131920 !important;
+  --color-text: #131920 !important;
+  --color-text-secondary: #5e5e5e !important;
+  --color-text-tertiary: #656871 !important;
+  --color-text-muted: #656871 !important;
+  --color-text-on-primary: #ffffff !important;
+  --color-success: #00802f !important;
+  --color-success-dark: #00471e !important;
+  --color-success-light: #d9ffd6 !important;
+  --color-success-hover: #005c26 !important;
+  --color-success-bg: #e6f5eb !important;
+  --color-success-border: #b3d9bf !important;
+  --color-success-foreground: #00802f !important;
+  --color-success-dark-foreground: #00471e !important;
+  --color-success-text: #00471e !important;
+  --color-error: #db0000 !important;
+  --color-error-dark: #700000 !important;
+  --color-error-light: #ffe0e0 !important;
+  --color-error-hover: #ffe0e0 !important;
+  --color-error-bg: #fceaea !important;
+  --color-error-border: #f2cccc !important;
+  --color-error-active-border: #db0000 !important;
+  --color-error-foreground: #db0000 !important;
+  --color-error-dark-foreground: #700000 !important;
+  --color-error-inverse: #ffffff !important;
+  --color-error-text: #700000 !important;
+  --color-warning: #f2b100 !important;
+  --color-warning-dark: #573a00 !important;
+  --color-warning-light: #fffbbd !important;
+  --color-warning-hover: #db9200 !important;
+  --color-warning-bg: #fef7e6 !important;
+  --color-warning-border: #f9dfa3 !important;
+  --color-warning-foreground: #f2b100 !important;
+  --color-warning-dark-foreground: #573a00 !important;
+  --color-warning-inverse: #573a00 !important;
+  --color-surface-warning: #fffbbd !important;
+  --color-text-warning: #573a00 !important;
+  --color-info: #006ce0 !important;
+  --color-info-dark: #002a66 !important;
+  --color-info-light: #d1f1ff !important;
+  --color-info-hover: #003b8f !important;
+  --color-info-bg: #ebf3fc !important;
+  --color-info-border: #b3d1f0 !important;
+  --color-info-foreground: #006ce0 !important;
+  --color-info-dark-foreground: #002a66 !important;
+  --color-info-inverse: #ffffff !important;
+  --color-overlay: rgba(0, 0, 0, .5) !important;
+  --color-shadow: rgba(0, 0, 0, .08) !important;
+  --color-hover: rgba(0, 0, 0, .05) !important;
+  --color-tooltip-bg: rgba(0, 0, 0, .85) !important;
+  --color-tooltip-text: #ffffff !important;
+  --color-voice-purple: #8575ff !important;
+  --color-voice-purple-dark: #4200db !important;
+  --color-voice-purple-light: #8575ff !important;
+  --color-voice-red: #db0000 !important;
+  --color-voice-red-dark: #700000 !important;
+  --color-voice-amber: #f2b100 !important;
+  --color-voice-purple-glow: rgba(66, 0, 219, .4) !important;
+  --color-voice-red-glow: rgba(219, 0, 0, .4) !important;
+  --font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  --font-mono: "SF Mono", "Monaco", "Menlo", "Consolas", monospace !important;
+  --text-2xs: .5625rem !important;
+  --text-xs: .625rem !important;
+  --text-sm: .6875rem !important;
+  --text-base: .75rem !important;
+  --text-md: .8125rem !important;
+  --text-lg: .875rem !important;
+  --text-xl: 1rem !important;
+  --text-2xl: 1.125rem !important;
+  --text-3xl: 1.25rem !important;
+  --text-4xl: 1.5rem !important;
+  --text-5xl: 2rem !important;
+  --spacing-1: calc(.25rem * 1) !important;
+  --spacing-1-5: calc(.25rem * 1.5) !important;
+  --spacing-2: calc(.25rem * 2) !important;
+  --spacing-3: calc(.25rem * 3) !important;
+  --spacing-4: calc(.25rem * 4) !important;
+  --spacing-5: calc(.25rem * 5) !important;
+  --spacing-6: calc(.25rem * 6) !important;
+  --spacing-7: calc(.25rem * 7) !important;
+  --spacing-8: calc(.25rem * 8) !important;
+  --spacing-9: calc(.25rem * 9) !important;
+  --spacing-10: calc(.25rem * 10) !important;
+  --border-radius-rounded-lg: 8px !important;
+  --radius-sm: 6px !important;
+  --radius-md: 10px !important;
+  --radius-card: 12px !important;
+  --radius-lg: 16px !important;
+  --radius-pill: 8px !important;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .05) !important;
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, .08) !important;
+  --shadow-lg: 0 4px 16px 4px rgba(0, 0, 0, .16), 0 2px 6px 1px rgba(0, 0, 0, .16) !important;
+  --color-success-bg-solid: #d9ffd6 !important;
+  --color-error-bg-solid: #ffe0e0 !important;
+  --color-error-border-solid: #ffe0e0 !important;
+  --color-warning-bg-solid: #fffbbd !important;
+  --color-warning-text: #573a00 !important;
+  --color-info-bg-solid: #d1f1ff !important;
+  --color-info-bg-solid-alt: #d1f1ff !important;
+  --color-info-text: #002a66 !important;
+  --color-info-text-alt: #002a66 !important;
+  --color-emerald: #10b981 !important;
+  --color-teal: #4ecdc4 !important;
+  --color-code-bg: #F3F3F7 !important;
+  --color-code-header-bg: #f1f3f5 !important;
+  --color-code-text: #24292e !important;
+  --color-code-border: #e1e4e8 !important;
+  --color-code-muted: #6a737d !important;
+  --color-inline-code-bg: #F3F3F7 !important;
+  --color-inline-code-text: #24292e !important;
+  --color-inline-code-border: #e1e4e8 !important;
+  --color-scrollbar-thumb: #d1d5db !important;
+  --color-scrollbar-track: transparent !important;
+  --qs-data-cat-01: #4338CA !important;
+  --qs-data-cat-02: #D97706 !important;
+  --qs-data-cat-03: #0891B2 !important;
+  --qs-data-cat-04: #8B5CF6 !important;
+  --qs-data-cat-05: #15803D !important;
+  --qs-data-cat-06: #0C4A6E !important;
+  --qs-data-cat-07: #D946EF !important;
+  --qs-data-cat-08: #65A30D !important;
+  --qs-data-cat-09: #1D4ED8 !important;
+  --qs-data-cat-10: #831843 !important;
+  --qs-data-cat-11: #C2410C !important;
+  --qs-data-cat-12: #115E59 !important;
+  --qs-data-cat-other: #737373 !important;
+  --qs-content: #fff !important;
+  --qs-main: #f9f9fb !important;
+  --qs-primary-foreground: #131920 !important;
+  --qs-secondary-foreground: #656871 !important;
+  --qs-tertiary-foreground: #656871 !important;
+  --qs-placeholder-foreground: #656871 !important;
+  --qs-divider: #dedee3 !important;
+  --qs-default-border: #8c8c94 !important;
+  --qs-neutral-soft: #b4b4bb !important;
+  --qs-neutral-gray-50: #f9fafb !important;
+  --qs-tertiary-background: #f9fafb !important;
+  --qs-action-hover: #f3f3f7 !important;
+  --qs-primary-default: #4200db !important;
+  --qs-primary-dark: #35009e !important;
+  --qs-primary-medium: #8575ff !important;
+  --qs-primary-light: #e8e6ff !important;
+  --qs-primary-inverse: #fff !important;
+  --qs-success-default: #00802f !important;
+  --qs-success-dark: #00471e !important;
+  --qs-success-light: #d9ffd6 !important;
+  --qs-error-default: #db0000 !important;
+  --qs-error-dark: #700000 !important;
+  --qs-warning-default: #f2b100 !important;
+  --qs-warning-dark: #573a00 !important;
+  --qs-warning-light: #fffbbd !important;
+  --qs-info-default: #006ce0 !important;
+  --qs-info-dark: #002a66 !important;
+  --qs-font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --safe-top: 0.0px !important;
+  --safe-bottom: 0.0px !important;
+  --safe-left: 0.0px !important;
+  --safe-right: 0.0px !important;
+  --qs-action-active: #e8e6ff !important;
+  --qs-action-active-hover: #b2a8ff !important;
+  --qs-action-disabled: #f3f3f7 !important;
+  --qs-active-border: #4200db !important;
+  --qs-application-navbar: #4200db !important;
+  --qs-application-navbar-dark: #35009e !important;
+  --qs-application-navbar-foreground: #fff !important;
+  --qs-application-navbar-light: #e8e6ff !important;
+  --qs-automation-dark: #660052 !important;
+  --qs-automation-default: #d600ba !important;
+  --qs-automation-light: #ffe0fb !important;
+  --qs-automation-medium: #b3008f !important;
+  --qs-automation-soft: #ff94f1 !important;
+  --qs-avatar-blue-bg: #d1f1ff !important;
+  --qs-avatar-blue-fg: #002a66 !important;
+  --qs-avatar-fuchsia-bg: #fce6ff !important;
+  --qs-avatar-fuchsia-fg: #590066 !important;
+  --qs-avatar-green-bg: #d9ffd6 !important;
+  --qs-avatar-green-fg: #00471e !important;
+  --qs-avatar-neutral-bg: #dedee3 !important;
+  --qs-avatar-neutral-fg: #131920 !important;
+  --qs-avatar-orange-bg: #ffe0d6 !important;
+  --qs-avatar-orange-fg: #661800 !important;
+  --qs-avatar-pink-bg: #ffe0fb !important;
+  --qs-avatar-pink-fg: #660052 !important;
+  --qs-avatar-primary-bg: #e8e6ff !important;
+  --qs-avatar-primary-fg: #35009e !important;
+  --qs-avatar-red-bg: #ffe0e0 !important;
+  --qs-avatar-red-fg: #700000 !important;
+  --qs-avatar-violet-bg: #f2e5ff !important;
+  --qs-avatar-violet-fg: #45008a !important;
+  --qs-avatar-yellow-bg: #fffbbd !important;
+  --qs-avatar-yellow-fg: #573a00 !important;
+  --qs-blue-100: #e2ebff !important;
+  --qs-blue-1000: #060d27 !important;
+  --qs-blue-200: #c2d5ff !important;
+  --qs-blue-300: #9fbdff !important;
+  --qs-blue-400: #7ea0fc !important;
+  --qs-blue-50: #fafbff !important;
+  --qs-blue-500: #517df6 !important;
+  --qs-blue-600: #2d5fe8 !important;
+  --qs-blue-700: #1d3cb9 !important;
+  --qs-blue-800: #162c85 !important;
+  --qs-blue-900: #102165 !important;
+  --qs-blue-950: #0b1746 !important;
+  --qs-brand: #fff !important;
+  --qs-brand-foreground: #131920 !important;
+  --qs-brand-navbar: #131920 !important;
+  --qs-brand-navbar-dark: #000 !important;
+  --qs-brand-navbar-foreground: #fff !important;
+  --qs-brand-navbar-light: #dedee3 !important;
+  --qs-coachmark: #006ce0 !important;
+  --qs-connection-dark: #661800 !important;
+  --qs-connection-default: #db3300 !important;
+  --qs-connection-light: #ffe0d6 !important;
+  --qs-connection-soft: #ff997a !important;
+  --qs-content-inverse: #333843 !important;
+  --qs-content-inverse-active: #131920 !important;
+  --qs-contrast-foreground: #131920 !important;
+  --qs-control-selected-bg: #4200db !important;
+  --qs-control-selected-hover-bg: #35009e !important;
+  --qs-darkpurple1-100: #eee1ef !important;
+  --qs-darkpurple1-1000: #130b14 !important;
+  --qs-darkpurple1-200: #dcc0dd !important;
+  --qs-darkpurple1-300: #c99ecc !important;
+  --qs-darkpurple1-400: #b57ab8 !important;
+  --qs-darkpurple1-50: #f8f2f8 !important;
+  --qs-darkpurple1-500: #97529b !important;
+  --qs-darkpurple1-600: #754078 !important;
+  --qs-darkpurple1-700: #542e57 !important;
+  --qs-darkpurple1-800: #472749 !important;
+  --qs-darkpurple1-900: #341c35 !important;
+  --qs-darkpurple1-950: #241325 !important;
+  --qs-darkpurple2-100: #f1e3fc !important;
+  --qs-darkpurple2-1000: #1b042f !important;
+  --qs-darkpurple2-200: #e7d0fb !important;
+  --qs-darkpurple2-300: #d6b0f8 !important;
+  --qs-darkpurple2-400: #be81f3 !important;
+  --qs-darkpurple2-50: #f8f1fe !important;
+  --qs-darkpurple2-500: #a652ef !important;
+  --qs-darkpurple2-600: #8e24eb !important;
+  --qs-darkpurple2-700: #7413c9 !important;
+  --qs-darkpurple2-800: #580e98 !important;
+  --qs-darkpurple2-900: #36095d !important;
+  --qs-darkpurple2-950: #260642 !important;
+  --qs-data-categorical-01: #4338ca !important;
+  --qs-data-categorical-02: #d97706 !important;
+  --qs-data-categorical-03: #0891b2 !important;
+  --qs-data-categorical-04: #8b5cf6 !important;
+  --qs-data-categorical-05: #15803d !important;
+  --qs-data-categorical-06: #0c4a6e !important;
+  --qs-data-categorical-07: #d946ef !important;
+  --qs-data-categorical-08: #65a30d !important;
+  --qs-data-categorical-09: #1d4ed8 !important;
+  --qs-data-categorical-10: #831843 !important;
+  --qs-data-categorical-11: #c2410c !important;
+  --qs-data-categorical-12: #115e59 !important;
+  --qs-data-categorical-other: #737373 !important;
+  --qs-data-divergent-negative: #ea580c !important;
+  --qs-data-divergent-positive: #4f46e5 !important;
+  --qs-data-divergent-red-green-negative: #dc2626 !important;
+  --qs-data-divergent-red-green-positive: #16a34a !important;
+  --qs-data-missing: #d4d4d4 !important;
+  --qs-data-sentiment-neutral: #737373 !important;
+  --qs-data-sentiment-warning: #9e6900 !important;
+  --qs-data-sequential-duochromatic-high: #1e1b4b !important;
+  --qs-data-sequential-duochromatic-low: #8b5cf6 !important;
+  --qs-data-sequential-monochromatic-high: #4f46e5 !important;
+  --qs-default-badge: #b4b4bb !important;
+  --qs-default-badge-dot: #656871 !important;
+  --qs-dimension: #4200db !important;
+  --qs-dimension-experimental: #4200db !important;
+  --qs-dimension-experimental-foreground: #4200db !important;
+  --qs-dimension-foreground: #fff !important;
+  --qs-disabled: #8c8c94 !important;
+  --qs-disabled-border: #dedee3 !important;
+  --qs-disabled-foreground: #b4b4bb !important;
+  --qs-divider-light: #f3f3f7 !important;
+  --qs-error-active-border: #db0000 !important;
+  --qs-error-border: #ffe0e0 !important;
+  --qs-error-foreground: #db0000 !important;
+  --qs-error-inverse: #fff !important;
+  --qs-error-light: #ffe0e0 !important;
+  --qs-error-medium: #900 !important;
+  --qs-error-soft: #ff9e9e !important;
+  --qs-focus-offset: 1px !important;
+  --qs-font-base-letter-spacing: .15px !important;
+  --qs-font-display: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --qs-font-family: "Amazon Ember", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --qs-gradient-automation-light-stop: #ffe0fb !important;
+  --qs-gradient-automation-medium-stop: #b3008f !important;
+  --qs-gradient-automation-stop: #d600ba !important;
+  --qs-gradient-connection-light-stop: #ffe0d6 !important;
+  --qs-gradient-connection-stop: #db3300 !important;
+  --qs-gradient-insight-light-stop: #fce6ff !important;
+  --qs-gradient-insight-stop: #a000b8 !important;
+  --qs-gradient-visualization-light-stop: #f2e5ff !important;
+  --qs-gradient-visualization-stop: #7300e5 !important;
+  --qs-green-100: #ccffd8 !important;
+  --qs-green-1000: #001409 !important;
+  --qs-green-200: #a9efba !important;
+  --qs-green-300: #84d39a !important;
+  --qs-green-400: #71c68c !important;
+  --qs-green-50: #f0fff3 !important;
+  --qs-green-500: #5bbe7a !important;
+  --qs-green-600: #3c955a !important;
+  --qs-green-700: #227340 !important;
+  --qs-green-800: #00441f !important;
+  --qs-green-900: #003317 !important;
+  --qs-green-950: #002410 !important;
+  --qs-grid-gap: 16px !important;
+  --qs-grid-gap-xl: 24px !important;
+  --qs-hero-banner-button-hover: color-mix(in srgb, #fff, transparent 60%) !important;
+  --qs-hover-border: #333843 !important;
+  --qs-info-inverse: #fff !important;
+  --qs-info-light: #d1f1ff !important;
+  --qs-info-medium: #003b8f !important;
+  --qs-info-soft: #75cfff !important;
+  --qs-insight-dark: #590066 !important;
+  --qs-insight-default: #a000b8 !important;
+  --qs-insight-light: #fce6ff !important;
+  --qs-insight-soft: #f299ff !important;
+  --qs-main-foreground: #131920 !important;
+  --qs-main-secondary-foreground: #656871 !important;
+  --qs-measure: #00802f !important;
+  --qs-measure-experimental: #f2b100 !important;
+  --qs-measure-experimental-foreground: #f2b100 !important;
+  --qs-measure-foreground: #fff !important;
+  --qs-neutral-0: #fff !important;
+  --qs-neutral-100: #f5f3ef !important;
+  --qs-neutral-1000: #0b0a0a !important;
+  --qs-neutral-200: #ece9e4 !important;
+  --qs-neutral-300: #e2dfda !important;
+  --qs-neutral-400: #cdc9c1 !important;
+  --qs-neutral-50: #faf9f7 !important;
+  --qs-neutral-500: #adaaa3 !important;
+  --qs-neutral-600: #94918b !important;
+  --qs-neutral-700: #7d7a73 !important;
+  --qs-neutral-800: #5e5b56 !important;
+  --qs-neutral-900: #302f2c !important;
+  --qs-neutral-950: #151310 !important;
+  --qs-neutral-black: #000 !important;
+  --qs-neutral-dark: #333843 !important;
+  --qs-neutral-deep: #656871 !important;
+  --qs-neutral-default: #dedee3 !important;
+  --qs-neutral-light: #f3f3f7 !important;
+  --qs-neutral-lightest: #f9f9fb !important;
+  --qs-neutral-medium: #8c8c94 !important;
+  --qs-neutral-strong: #131920 !important;
+  --qs-neutral-white: #fff !important;
+  --qs-overlay: color-mix(in srgb, #131920, transparent 50%) !important;
+  --qs-popover-border: transparent !important;
+  --qs-primary-inverse-foreground: #fff !important;
+  --qs-primary-soft: #b2a8ff !important;
+  --qs-progress-active: #4200db !important;
+  --qs-red-100: #ffe4e1 !important;
+  --qs-red-1000: #240004 !important;
+  --qs-red-200: #ffc7c2 !important;
+  --qs-red-300: #ffa099 !important;
+  --qs-red-400: #eb6560 !important;
+  --qs-red-50: #fff6f5 !important;
+  --qs-red-500: #c33c38 !important;
+  --qs-red-600: #aa2b2b !important;
+  --qs-red-700: #8a0f0f !important;
+  --qs-red-800: #6e000d !important;
+  --qs-red-900: #57000a !important;
+  --qs-red-950: #3d0007 !important;
+  --qs-secondary: #dedee3 !important;
+  --qs-secondary-dark: #b4b4bb !important;
+  --qs-secondary-light: #f3f3f7 !important;
+  --qs-shadow: #00000029 !important;
+  --qs-shadow-lg: 0 4px 16px 4px #00000029, 0 2px 6px 1px #00000029 !important;
+  --qs-shadow-md: 0 0 2px 0 #00000029, 0 2px 8px 1px #00000029 !important;
+  --qs-shadow-pin-left: inset -4px 0 4px -4px #00000029 !important;
+  --qs-shadow-pin-right: inset 4px 0 4px -4px #00000029 !important;
+  --qs-shadow-sm: 0 0 2px 0 #00000029, 0 0 4px 0 #00000029 !important;
+  --qs-shadow-xl: 0 4px 8px 2px #00000029, 0 6px 20px 4px #00000029 !important;
+  --qs-spice: #ff9800 !important;
+  --qs-success-inverse: #fff !important;
+  --qs-success-medium: #005c26 !important;
+  --qs-success-soft: #aeffa8 !important;
+  --qs-tag-default: #dedee3 !important;
+  --qs-tag-soft-border: #b4b4bb !important;
+  --qs-toggle-tile-lg: calc(.25rem * 15) !important;
+  --qs-toggle-tile-md: calc(.25rem * 12) !important;
+  --qs-toggle-tile-sm: calc(.25rem * 8) !important;
+  --qs-transparent: transparent !important;
+  --qs-visualization-dark: #45008a !important;
+  --qs-visualization-default: #7300e5 !important;
+  --qs-visualization-light: #f2e5ff !important;
+  --qs-visualization-soft: #d4a8ff !important;
+  --qs-warning-experimental: #f2b100 !important;
+  --qs-warning-experimental-light: #fffbbd !important;
+  --qs-warning-experimental-light-foreground: #fffbbd !important;
+  --qs-warning-inverse: #573a00 !important;
+  --qs-warning-medium: #db9200 !important;
+  --qs-warning-soft: #ffed4d !important;
+  --qs-width-modal-lg: 1136px !important;
+  --qs-width-modal-md: 600px !important;
+  --qs-width-modal-sm: 384px !important;
+  --qs-yellow-100: #fff5cf !important;
+  --qs-yellow-1000: #1f1100 !important;
+  --qs-yellow-200: #ffe79e !important;
+  --qs-yellow-300: #fbd86f !important;
+  --qs-yellow-400: #facb3d !important;
+  --qs-yellow-50: #fffcf0 !important;
+  --qs-yellow-500: #e2ac36 !important;
+  --qs-yellow-600: #ca8d2b !important;
+  --qs-yellow-700: #9d672f !important;
+  --qs-yellow-800: #7a4c19 !important;
+  --qs-yellow-900: #522e00 !important;
+  --qs-yellow-950: #381f00 !important;
+  --qs-duration-reorder: .125s !important;
+  --qs-ease-reorder: ease-in-out !important;
+  --z-subtask-modal: 10000 !important;
+  --z-above-subtask-modal: 10001 !important;
+  --react-pdf-text-layer: 1 !important;
+  --highlight-bg-color: rgba(180, 0, 170, 1) !important;
+  --highlight-selected-bg-color: rgba(0, 100, 0, 1) !important;
+  --react-pdf-annotation-layer: 1 !important;
+  --annotation-unfocused-field-background: url("data:image/svg+xml;charset=UTF-8,<svg width='1px' height='1px' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' style='fill:rgba(0, 54, 255, 0.13);'/></svg>") !important;
+  --input-focus-border-color: Highlight !important;
+  --input-focus-outline: 1px solid Canvas !important;
+  --input-unfocused-border-color: transparent !important;
+  --input-disabled-border-color: transparent !important;
+  --input-hover-border-color: black !important;
+  --link-outline: none !important;
+}</style><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Superstore Sales Analysis | Python</title>
+<style nonce="1J4Jh/Be9c3nLkfG1N48ag==">
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f4f6fb;color:#1f2937;line-height:1.6}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:56px 20px;text-align:center}
+header h1{margin:0 0 8px;font-size:2.3rem}header p{margin:0 auto;max-width:720px;opacity:.9}
+.btns{margin-top:22px}.btn{display:inline-block;margin:4px;padding:10px 18px;border-radius:8px;background:#fff;color:#1e3a8a;text-decoration:none;font-weight:600}.btn.o{background:transparent;color:#fff;border:1px solid #fff}
+main{max-width:1000px;margin:0 auto;padding:28px 18px}h2{color:#1e3a8a;margin-top:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}.stat span{font-size:.8rem;color:#6b7280;text-transform:uppercase}.stat b{display:block;font-size:1.15rem;margin-top:4px}
+.card{background:#fff;border-radius:14px;padding:24px;margin:22px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.qh{display:flex;align-items:center;gap:12px}.qh h3{margin:0}.num{background:#2563eb;color:#fff;border-radius:8px;padding:4px 10px;font-weight:700}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:10px;overflow-x:auto;font-size:.85rem}
+.tags{color:#2563eb;font-size:.85rem;font-weight:600;margin-bottom:10px}h4{margin:18px 0 6px;color:#374151}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}th{background:#eff6ff;color:#1e3a8a;text-align:left}th,td{padding:8px 10px;border-bottom:1px solid #e5e7eb}
+.insight{background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;border-radius:8px;margin-top:18px}.insight p{margin:6px 0 0}
+ul li{margin-bottom:8px}footer{text-align:center;color:#6b7280;padding:30px;font-size:.9rem}
+</style></head><body>
+<header><h1>🛒 Superstore Sales Analysis</h1>
+<p>Python analysis of a US retail store's sales data, exploring product performance, regional margins, the impact of discounts, customer segments and loss-making items.</p>
+<div class="btns"><a class="btn" href="https://github.com/jusmartinsmm-dot/superstore-sales-analysis/blob/main/superstore_sales_analysis.ipynb">View Notebook</a><a class="btn o" href="https://github.com/jusmartinsmm-dot/superstore-sales-analysis">GitHub Repository</a></div></header>
+<main>
+<h2>Project Overview</h2>
+<div class="grid"><div class="stat"><span>Tools</span><b>Python · Pandas · NumPy</b></div><div class="stat"><span>Dataset</span><b><a href="COLE_O_LINK_AQUI">Superstore (Kaggle)</a></b></div><div class="stat"><span>Dataset size</span><b>9,994 rows · 21 columns</b></div><div class="stat"><span>Data quality</span><b>No missing values</b></div></div>
+<h2>Business Questions</h2><ul>
+<li>Which sub-categories sell the most, and which ones have a negative profit?</li><li>Which region has the lowest profit margin?</li><li>Are high discounts linked to losses?</li><li>Which customer segment brings the most value per customer?</li><li>Which products cause the biggest losses, and how much do losses cost the store?</li></ul>
+<h2>Analysis</h2>
+<section class="card"><div class="qh"><span class="num">Q1</span><h3>Top Sub-Categories &amp; Negative Profit</h3></div>
+<p class="question"><strong>Question:</strong> Which are the top 5 sub-categories by sales? And which sub-categories have a negative total profit?</p>
+<pre><code>
+sub_cat = superstore_df.groupby('Sub-Category').agg(
+    sales = ('Sales' , 'sum'),
+    profit = ('Profit', 'sum')
+).round(2).reset_index()
+
+sales_top5 = sub_cat.nlargest(5, 'sales')
+print(sales_top5)
+
+profit_negative = sub_cat.query('profit &lt; 0')
+profit_negative = profit_negative.sort_values('profit', ascending=True)
+print(profit_negative)</code></pre><div class="tags">GROUP BY · agg · nlargest · query · sort_values</div>
+<h4>Top 5 by sales</h4><div class="tw"><table><thead><tr><th>Sub-Category</th><th>Sales</th><th>Profit</th></tr></thead><tbody><tr><td>Phones</td><td>330,007.05</td><td>44,515.73</td></tr><tr><td>Chairs</td><td>328,449.10</td><td>26,590.17</td></tr><tr><td>Storage</td><td>223,843.61</td><td>21,278.83</td></tr><tr><td>Tables</td><td>206,965.53</td><td>-17,725.48</td></tr><tr><td>Binders</td><td>203,412.73</td><td>30,221.76</td></tr></tbody></table></div><h4>Negative total profit</h4><div class="tw"><table><thead><tr><th>Sub-Category</th><th>Sales</th><th>Profit</th></tr></thead><tbody><tr><td>Tables</td><td>206,965.53</td><td>-17,725.48</td></tr><tr><td>Bookcases</td><td>114,880.00</td><td>-3,472.56</td></tr><tr><td>Supplies</td><td>46,673.54</td><td>-1,189.10</td></tr></tbody></table></div><div class="insight"><strong>💡 Insight</strong><p>The Phones sub-category leads in sales, with around 330K. The second one, Chairs, is very close, with around 328K. What stands out is that Tables ranks 4th in sales, with 206,965, but has a negative total profit of −17,725. This indicates that, if sales conditions stay the same, selling more tables is likely to increase the loss. It would be worth investigating the discounts given on tables to see whether they have an impact on the sub-category's loss.</p></div></section>
+<section class="card"><div class="qh"><span class="num">Q2</span><h3>Profit Margin by Region</h3></div>
+<p class="question"><strong>Question:</strong> For each region, calculate total sales, total profit and profit margin. Which region has the lowest margin?</p>
+<pre><code>## Question 2
+
+region = superstore_df.groupby('Region').agg(
+    total_sales = ('Sales', 'sum'),
+    total_profit = ('Profit', 'sum')
+).round(2).reset_index()
+
+region['profit_margin'] = (region['total_profit'] / region['total_sales'] * 100).round(1)
+region_sorted = region.sort_values('profit_margin', ascending=False)
+print(region_sorted)</code></pre><div class="tags">groupby · agg · calculated column · sort_values</div>
+<h4>Result</h4><div class="tw"><table><thead><tr><th>Region</th><th>Total Sales</th><th>Total Profit</th><th>Margin</th></tr></thead><tbody><tr><td>West</td><td>725,457.82</td><td>108,418.45</td><td>14.9%</td></tr><tr><td>East</td><td>678,781.24</td><td>91,522.78</td><td>13.5%</td></tr><tr><td>South</td><td>391,721.90</td><td>46,749.43</td><td>11.9%</td></tr><tr><td>Central</td><td>501,239.89</td><td>39,706.36</td><td>7.9%</td></tr></tbody></table></div><div class="insight"><strong>💡 Insight</strong><p>The region with the lowest margin is Central, with 7.9%, even though it sells more than South (around 501K vs. 392K), which has a margin of 11.9%. This shows that higher sales do not necessarily mean a higher margin. It would be interesting to investigate the discounts given in the Central region to see whether reducing them could increase the margin.</p></div></section>
+<section class="card"><div class="qh"><span class="num">Q3</span><h3>Impact of Discounts</h3></div>
+<p class="question"><strong>Question:</strong> Group items into discount ranges and calculate the average profit and number of loss-making items. Are high discounts linked to losses?</p>
+<pre><code>## Question 3
+
+conditions = [superstore_df['Discount'] == 0,
+              (superstore_df['Discount'] &gt; 0) &amp; (superstore_df['Discount']&lt;= 0.2),
+              superstore_df['Discount'] &gt; 0.2]
+outcomes = ['No discount', 'Up to 20%', 'Above 20%']
+
+superstore_df['discount_range'] = np.select(conditions, outcomes, default='Unknown')
+
+discount_df = superstore_df.groupby('discount_range').agg(
+    avg_profit = ('Profit', 'mean'),
+    loss_items = ('Profit', lambda x: (x &lt; 0).sum()),
+    loss_amount = ('Profit', lambda x: x[x &lt; 0].sum())
+).round(1).reset_index()
+discount_df = discount_df.sort_values('loss_amount', ascending=True)
+print(discount_df)</code></pre><div class="tags">np.select · groupby · lambda</div>
+<h4>Result</h4><div class="tw"><table><thead><tr><th>Discount Range</th><th>Avg Profit</th><th>Loss Items</th><th>Loss Amount</th></tr></thead><tbody><tr><td>Above 20%</td><td>-97.2</td><td>1,348</td><td>-138,515.20</td></tr><tr><td>Up to 20%</td><td>26.5</td><td>523</td><td>-17,616.00</td></tr><tr><td>No discount</td><td>66.9</td><td>0</td><td>0.00</td></tr></tbody></table></div><div class="insight"><strong>💡 Insight</strong><p>High discounts are strongly linked to losses. The biggest loss comes from items with discounts above 20%: they have an average profit of −$97.2, 1,348 items with a loss, and lose around $138,515 in total. This supports the hypothesis raised in the previous questions. Items with discounts up to 20% still have a positive average profit ($26.5), but lose around $17,616. Items with no discount have the highest average profit ($66.9) and no losses at all. This suggests that the store should review its policy of discounts above 20%. As a next step, it would be worth checking whether the Tables sub-category and the Central region receive more of these high discounts.</p></div></section>
+<section class="card"><div class="qh"><span class="num">Q4</span><h3>Customer Segments</h3></div>
+<p class="question"><strong>Question:</strong> For each segment, calculate unique customers, total sales and sales per customer. Which segment brings the most value per customer?</p>
+<pre><code>## Question 4:
+
+segment_df = superstore_df.groupby('Segment').agg(
+    unique_customers = ('Customer ID', 'nunique'),
+    total_sales = ('Sales', 'sum')
+).round(2).reset_index()
+
+segment_df['sales_per_customer'] = (segment_df['total_sales'] / segment_df['unique_customers']).round(2)
+
+segment_df = segment_df.sort_values('sales_per_customer', ascending=False)
+
+print(segment_df)</code></pre><div class="tags">nunique · calculated column · sort_values</div>
+<h4>Result</h4><div class="tw"><table><thead><tr><th>Segment</th><th>Unique Customers</th><th>Total Sales</th><th>Sales per Customer</th></tr></thead><tbody><tr><td>Corporate</td><td>236</td><td>706,146.37</td><td>2,992.15</td></tr><tr><td>Home Office</td><td>148</td><td>429,653.15</td><td>2,903.06</td></tr><tr><td>Consumer</td><td>409</td><td>1,161,401.34</td><td>2,839.61</td></tr></tbody></table></div><div class="insight"><strong>💡 Insight</strong><p>The Corporate segment brings the most value per customer, with 236 unique customers and average sales of $2,992 per customer. The Consumer segment has the most unique customers (409) and the highest total sales ($1,161,401, around 50.6% of all sales), but the lowest sales per customer ($2,840). However, the difference between Corporate and Consumer is only around $153 per customer. Home Office has the fewest unique customers (148) and is close to the top, with $2,903 per customer, only $89 less than Corporate. Since the differences are small, Consumer remains the store's main segment. Still, attracting more Corporate and Home Office customers could be an opportunity, as they spend slightly more on average.</p></div></section>
+<section class="card"><div class="qh"><span class="num">Q5</span><h3>Loss-Making Products</h3></div>
+<p class="question"><strong>Question:</strong> Which are the 10 products with the highest total loss? How much do all loss-making items cost the store, and what share of total profit does this represent?</p>
+<pre><code>## Question 5
+
+product_df = superstore_df.groupby(['Product Name', 'Sub-Category']).agg(
+    total_sales = ('Sales', 'sum'),
+    total_profit = ('Profit', 'sum')
+  ).reset_index()
+
+profit_loss_top10 = product_df.nsmallest(10, 'total_profit')
+
+loss_amount = superstore_df.query('Profit &lt; 0')['Profit'].sum().round(2)
+
+total_profit = superstore_df['Profit'].sum()
+
+percentage_loss = (abs(loss_amount / total_profit) * 100).round(1)
+
+print(profit_loss_top10)
+print(loss_amount, total_profit, percentage_loss)</code></pre><div class="tags">groupby (2 columns) · nsmallest · query · abs</div>
+<h4>Top 10 products by loss</h4><div class="tw"><table><thead><tr><th>Product Name</th><th>Sub-Category</th><th>Total Sales</th><th>Total Profit</th></tr></thead><tbody><tr><td>Cubify CubeX 3D Printer Double Head Print</td><td>Machines</td><td>11,099.96</td><td>-8,879.97</td></tr><tr><td>Lexmark MX611dhe Monochrome Laser Printer</td><td>Machines</td><td>16,829.90</td><td>-4,589.97</td></tr><tr><td>Cubify CubeX 3D Printer Triple Head Print</td><td>Machines</td><td>7,999.98</td><td>-3,839.99</td></tr><tr><td>Chromcraft Bull-Nose Wood Oval Conference Tabl…</td><td>Tables</td><td>9,917.64</td><td>-2,876.12</td></tr><tr><td>Bush Advantage Collection Racetrack Conference…</td><td>Tables</td><td>9,544.73</td><td>-1,934.40</td></tr><tr><td>GBC DocuBind P400 Electric Binding System</td><td>Binders</td><td>17,965.07</td><td>-1,878.17</td></tr><tr><td>Cisco TelePresence System EX90 Videoconferenci…</td><td>Machines</td><td>22,638.48</td><td>-1,811.08</td></tr><tr><td>Martin Yale Chadless Opener Electric Letter Op…</td><td>Supplies</td><td>16,656.20</td><td>-1,299.18</td></tr><tr><td>Balt Solid Wood Round Tables</td><td>Tables</td><td>6,518.75</td><td>-1,201.06</td></tr><tr><td>BoxOffice By Design Rectangular and Half-Moon…</td><td>Tables</td><td>1,706.25</td><td>-1,148.44</td></tr></tbody></table></div><h4>Overall impact</h4><div class="tw"><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td>Total loss of loss-making items</td><td>−$156,131.29</td></tr><tr><td>Store total profit</td><td>$286,397.02</td></tr><tr><td>Loss as % of total profit</td><td>54.5%</td></tr></tbody></table></div><div class="insight"><strong>💡 Insight</strong><p>The top 10 products with the highest total loss come mainly from the Machines (4) and Tables (4) sub-categories, followed by Binders (1) and Supplies (1). Altogether, loss-making items cost the store −$156,131, which is equal to 54.5% of its total profit ($286,397). In other words, without these losses, the store's profit could be over 50% higher. As seen in Questions 1 and 3, Tables is the sub-category with the biggest loss, and discounts above 20% are strongly linked to losses. The store should review its discount policy, and it would be worth checking whether the products in this top 10, especially Machines and Tables, are often sold with high discounts.</p></div></section>
+
+<h2>Key Findings &amp; Recommendations</h2><div class="card"><ul>
+<li><strong>High discounts drive most losses:</strong> discounts above 20% account for 1,348 of the 1,871 loss-making items (72%) and around $138,515 in losses.</li>
+<li><strong>Selling more ≠ earning more:</strong> Tables is 4th in sales but has a −$17,725 profit; Central sells more than South but has the lowest margin (7.9%).</li>
+<li><strong>Losses are significant:</strong> loss-making items cost −$156,131, equal to 54.5% of total profit, led by Machines and Tables.</li>
+<li><strong>Recommendation:</strong> review the policy of discounts above 20% and investigate whether Tables, Machines and the Central region receive more high discounts.</li></ul></div>
+</main><footer>Superstore Sales Analysis · Python portfolio project by Juliana Martins</footer></body></html>
